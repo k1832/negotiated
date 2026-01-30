@@ -586,7 +586,7 @@ void NegotiatedPublisher::start()
     node_parameters_,
     node_topics_,
     supported_type_name,
-    rclcpp::QoS(100).transient_local(),
+    rclcpp::QoS(100).durability_volatile(),
     std::bind(
       &NegotiatedPublisher::supported_types_cb, this, std::placeholders::_1,
       std::placeholders::_2));

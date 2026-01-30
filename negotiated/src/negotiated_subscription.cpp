@@ -91,7 +91,7 @@ NegotiatedSubscription::NegotiatedSubscription(
     node_parameters_,
     node_topics_,
     negotiated_subscription_->get_topic_name() + std::string("/_supported_types"),
-    rclcpp::QoS(100).transient_local());
+    rclcpp::QoS(100).durability_volatile());
 }
 
 void NegotiatedSubscription::topics_info_cb(
